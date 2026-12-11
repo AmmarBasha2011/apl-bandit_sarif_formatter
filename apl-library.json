@@ -1,0 +1,20 @@
+{
+  "name": "bandit_sarif_formatter",
+  "package": "bandit-sarif-formatter",
+  "version": "1.0.0",
+  "title": "مكتبة bandit_sarif_formatter للغة APL",
+  "description": "مكتبة bandit_sarif_formatter للغة APL. كلمات عربية للغة APL تلف حزمة bandit_sarif_formatter.",
+  "entry": "bandit_sarif_formatter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bandit-sarif-formatter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bandit_sarif_formatter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bandit_sarif_formatter"
+}
