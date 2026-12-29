@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة bandit_sarif_formatter للغة APL
 
 مكتبة bandit_sarif_formatter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bandit_sarif_formatter`.
